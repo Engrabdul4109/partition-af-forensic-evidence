@@ -171,7 +171,8 @@ sudo gdisk -l /dev/loop24                                           # reports in
 ```
 
 ### B5. Inter-partition gap data hiding — Figs 4.62–4.70 
-`gap_mbr.img` and `gap_gpt.img` were new images (not clones): four primary partitions (1–3 = 800 MB, 4 = 1.3 GB) with two 200 MB gaps; evidence files in partitions 1–4 as in Part A; hashed; verified in Autopsy and FTK.```bash
+`gap_mbr.img` and `gap_gpt.img` were new images (not clones): four primary partitions (1–3 = 800 MB, 4 = 1.3 GB) with two 200 MB gaps; evidence files in partitions 1–4 as in Part A; hashed; verified in Autopsy and FTK.
+```bash
 sudo dd if=inter_part_gap_Hidden_Evidence/secret1.txt  of=/dev/loop16 bs=512 seek=1642496          conv=notrunc status=progress
 sudo dd if=inter_part_gap_Hidden_Evidence/secret2.csv  of=/dev/loop16 bs=512 seek=$((1642496+2048)) conv=notrunc status=progress
 sudo dd if=inter_part_gap_Hidden_Evidence/secret3.jpeg of=/dev/loop16 bs=512 seek=3690496          conv=notrunc status=progress
