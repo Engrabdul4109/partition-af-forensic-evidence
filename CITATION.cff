@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the article below."
+title: "Evidence and command log: partition-based anti-forensic techniques on MBR and GPT disk images"
+authors:
+  - family-names: "Abdulazeez"
+    given-names: "Abdulhafeez"
+  - family-names: "Danbatta"
+    given-names: "Hasheem"
+  - family-names: "Boadi"
+    given-names: "Priscilla"
+license: MIT
+repository-code: "<PASTE-GITHUB-URL-HERE>"
+# doi: "<ADD-ZENODO-DOI-AFTER-RELEASE>"
+preferred-citation:
+  type: article
+  title: "Evaluating the effectiveness of digital forensic tools in detecting partition-based anti-forensic techniques: A comparative analysis of MBR and GPT partitioning schemes"
+  authors:
+    - family-names: "Abdulazeez"
+      given-names: "Abdulhafeez"
+    - family-names: "Danbatta"
+      given-names: "Hasheem"
+    - family-names: "Boadi"
+      given-names: "Priscilla"
+  journal: "Forensic Science International: Digital Investigation"
+  year: 2026
