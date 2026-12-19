@@ -1,0 +1,8 @@
+# Never commit the 4 GiB disk images
+*.img
+*.img.gz
+*.E01
+*.dd
+# OS noise
+.DS_Store
+Thumbs.db
