@@ -9,7 +9,7 @@ authors:
   - family-names: "Boadi"
     given-names: "Priscilla"
 license: MIT
-repository-code: "<PASTE-GITHUB-URL-HERE>"
+repository-code: "https://github.com/Engrabdul4109/partition-af-forensic-evidence"
 # doi: "<ADD-ZENODO-DOI-AFTER-RELEASE>"
 preferred-citation:
   type: article
