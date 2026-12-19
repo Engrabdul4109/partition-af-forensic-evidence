@@ -10,7 +10,7 @@ authors:
     given-names: "Priscilla"
 license: MIT
 repository-code: "https://github.com/Engrabdul4109/partition-af-forensic-evidence"
-# doi: "<ADD-ZENODO-DOI-AFTER-RELEASE>"
+ doi: "https://zenodo.org/badge/DOI/10.5281/zenodo.25418243.svg)](https://doi.org/10.5281/zenodo.25418243"
 preferred-citation:
   type: article
   title: "Evaluating the effectiveness of digital forensic tools in detecting partition-based anti-forensic techniques: A comparative analysis of MBR and GPT partitioning schemes"
