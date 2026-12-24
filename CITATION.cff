@@ -1,25 +1,25 @@
 cff-version: 1.2.0
-message: "If you use these materials, please cite the article below."
-title: "Evidence and command log: partition-based anti-forensic techniques on MBR and GPT disk images"
+message: "If you use this evidence package, please cite it as below."
+type: dataset
+title: "Command log, ground truth and screenshots for: An Experimental Evaluation of Digital Forensics Tools in Detecting Partition-Based Anti-Forensic Techniques Across MBR and GPT Partitioning Schemes"
 authors:
-  - family-names: "Abdulazeez"
-    given-names: "Abdulhafeez"
-  - family-names: "Danbatta"
-    given-names: "Hasheem"
-  - family-names: "Boadi"
-    given-names: "Priscilla"
-license: MIT
+  - family-names: Abdulazeez
+    given-names: Abdulhafeez
+    affiliation: "University of Portsmouth"
+  - family-names: Danbatta
+    given-names: Hasheem
+    affiliation: "University of Portsmouth"
+  - family-names: Boadi
+    given-names: Priscilla
+    affiliation: "University of Portsmouth"
+  - family-names: Ahmad
+    given-names: Fahad
+    affiliation: "University of Portsmouth"
+  - family-names: Ashawa
+    given-names: Moses
+    affiliation: "Glasgow Caledonian University"
+  - family-names: Seid
+    given-names: Keyrat
+    affiliation: "University of Portsmouth"
 repository-code: "https://github.com/Engrabdul4109/partition-af-forensic-evidence"
-doi: "https://doi.org/10.5281/zenodo.25418243"
-preferred-citation:
-  type: article
-  title: "Evaluating the effectiveness of digital forensic tools in detecting partition-based anti-forensic techniques: A comparative analysis of MBR and GPT partitioning schemes"
-  authors:
-    - family-names: "Abdulazeez"
-      given-names: "Abdulhafeez"
-    - family-names: "Danbatta"
-      given-names: "Hasheem"
-    - family-names: "Boadi"
-      given-names: "Priscilla"
-  journal: "Forensic Science International: Digital Investigation"
-  year: 2026
+doi: "10.5281/zenodo.25418243"
