@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this evidence package, please cite it as below."
 type: dataset
-title: "Command log, ground truth and screenshots for: An Experimental Evaluation of Digital Forensics Tools in Detecting Partition-Based Anti-Forensic Techniques Across MBR and GPT Partitioning Schemes"
+title: "Command log, ground truth and screenshots for: Silent failures in partition analysis: A controlled evaluation of FTK and Autopsy against anti-forensics on MBR and GPT disks"
 authors:
   - family-names: Abdulazeez
     given-names: Abdulhafeez
