@@ -2,7 +2,7 @@
 
 Supporting material for:
 
-> Abdulazeez, A., Danbatta, H., Boadi, P., Ahmad, F., Ashawa, M., Seid, K. (2026). An Experimental Evaluation of Digital Forensics Tools in Detecting Partition-Based Anti-Forensic Techniques Across MBR and GPT Partitioning Schemes. Manuscript submitted to Forensic Science International: Digital Investigation.
+> Abdulazeez, A., Danbatta, H., Ashawa, M., Boadi, P., Ahmad, F., Seid, K. (2026). An experimental evaluation of digital forensics tools in detecting partition-based anti-forensic techniques across MBR and GPT partitioning schemess. Manuscript submitted to Forensic Science International: Digital Investigation.
 > https://doi.org/10.5281/zenodo.25418243
 
 The study compares FTK 7.6.0.1605 SP3 and Autopsy 4.22.1 on ten synthetic 4 GiB ext4 disk images (five partition-level anti-forensic techniques × MBR and GPT).
